@@ -1,0 +1,56 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>日本語Mad Libs</title>
+</head>
+<body>
+
+<h2>謎のテスト</h2>
+
+名前：<input id="name"><br>
+学校の教科：<input id="subject"><br>
+形容詞１：<input id="adj1"><br>
+名詞１：<input id="noun1"><br>
+形容詞２：<input id="adj2"><br>
+名詞２：<input id="noun2"><br>
+数字：<input id="number"><br>
+質問：<input id="question"><br>
+有名人：<input id="famousperson"><br>
+誰かの名字：<input id="lastname"><br>
+セリフ：<input id="phrase"><br>
+形容詞３：<input id="adj3"><br>
+
+<button onclick="makeStory()">文章を作る</button>
+
+<p id="result"></p>
+
+<script>
+function makeStory(){
+  let name = document.getElementById("name").value;
+  let subject = document.getElementById("subject").value;
+  let adj1 = document.getElementById("adj1").value;
+  let noun1 = document.getElementById("noun1").value;
+  let adj2 = document.getElementById("adj2").value;
+  let noun2 = document.getElementById("noun2").value;
+  let number = document.getElementById("number").value;
+  let question = document.getElementById("question").value;
+  let famousperson = document.getElementById("famousperson").value;
+  let lastname = document.getElementById("lastname").value;
+  let phrase = document.getElementById("phrase").value;
+  let adj3 = document.getElementById("adj3").value;
+
+
+  let story = "ある日、" + name + "は心配していた。" +
+              "というのも" + name + "は" + subject +" のテストを明日受けなければならなかった。" +
+              "しかし" + name + "は" + adj1 + "" + noun1 + "に" + adj2 + "" + noun2 + "を置き忘れてしまって勉強できなかった。" +
+              "テストの間、" + name + "は" + number + "問目の質問" + question + "?の答えを忘れてしまった。" +
+              "考えに考え抜いて" + name + "はついに「" + famousperson + "」と書いた。これで心配無用。" +
+              "そして"+ name + "はテストに合格し、先生である" + lastname + "は「" + phrase + "！」と言った。" +
+              "それを聞いて" + name + "は" + adj3 + "と思った。";
+
+  document.getElementById("result").innerText = story;
+}
+</script>
+
+</body>
+</html>
